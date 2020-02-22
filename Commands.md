@@ -5,7 +5,7 @@
 
 Permission: `catalyst.command.ban`
 
-Aliases: `new`, `alias`
+Aliases: `cban`
 
 Usage: `/ban <name> [reason]`
 
@@ -15,7 +15,7 @@ Usage: `/ban <name> [reason]`
 
 Permission: `catalyst.command.tempban`
 
-Aliases: `new`, `alias`
+Aliases: `ctempban`
 
 Usage: `/tempban <user> <duration> [reason]`
 
@@ -26,7 +26,7 @@ Usage: `/tempban <user> <duration> [reason]`
 
 Permission: `catalyst.command.broadcast`
 
-Aliases: `new`, `alias`
+Aliases: `cbroadcast`
 
 Usage: `/broadcast [message]`
 
@@ -36,7 +36,7 @@ Usage: `/broadcast [message]`
 
 Permission: `catalyst.command.find`
 
-Aliases: `new`, `alias`
+Aliases: `cfind`
 
 Usage: `/find <player>`
 
@@ -46,7 +46,7 @@ Usage: `/find <player>`
 
 Permission: `catalyst.command.info`
 
-Aliases: `new`, `alias`
+Aliases: `cinfo`
 
 Usage: `/info <player>`
 
@@ -56,7 +56,7 @@ Usage: `/info <player>`
 
 Permission: `catalyst.command.kick`, `catalyst.command.kick.exempt`
 
-Aliases: `new`, `alias`
+Aliases: `ckick`
 
 Usage: `/kick <player> [reason]`
 
@@ -65,8 +65,6 @@ Usage: `/kick <player> [reason]`
 ## Swear / Exception
 
 Permission: `catalyst.command.language.admin`
-
-Aliases: `new`, `alias`
 
 Usage: `/swear (add|remove <word>)`
 
@@ -86,7 +84,7 @@ Additional Usage:
 
 Permission: `catalyst.command.list`
 
-Aliases: `new`, `alias`
+Aliases: `clist`
 
 Usage: `/list`
 
@@ -96,7 +94,7 @@ Usage: `/list`
 
 Permission: `catalyst.command.kick`, `catalyst.command.kick.exempt`
 
-Aliases: `msg`, `pm`, `tell`, `whisper`
+Aliases: `msg`, `pm`, `tell`, `whisper`, `m`, `t`
 
 Usage: `/msg <player> [message]`
 
@@ -106,7 +104,7 @@ Usage: `/msg <player> [message]`
 
 Permission: `catalyst.command.mute`, `catalyst.command.mute.exempt`
 
-Aliases: `new`, `alias`
+Aliases: `cmute`
 
 Usage: `/mute <player> [reason]`
 
@@ -116,7 +114,7 @@ Usage: `/mute <player> [reason]`
 
 Permission: `catalyst.command.nickname`, `catalyst.command.nickname.color`, `catalyst.command.nickname.other`
 
-Aliases: `new`, `alias`
+Aliases: `cnick`, nickname
 
 Usage: `/nick <nickname>` or `/nick <player> <nickname>`
 
@@ -126,8 +124,6 @@ Usage: `/nick <nickname>` or `/nick <player> <nickname>`
 
 Permission: `catalyst.command.reload`
 
-Aliases: `new`, `alias`
-
 Usage: `/catalyst reload`
 
 ***
@@ -136,7 +132,7 @@ Usage: `/catalyst reload`
 
 Permission: `catalyst.command.send`
 
-Aliases: `new`, `alias`
+Aliases: `csend`
 
 Usage: `/send <player> <server>`
 
@@ -168,16 +164,14 @@ Permission: `catalyst.command.stafflist`
 
 * Staff: `catalyst.stafflist.staff`
 
-Aliases: `new`, `alias`
-
-Usage: `/kick <player> [reason]`
+Usage: `/stafflist`
 
 ***
 ## TempMute
 
 Permission: `catalyst.command.mute`
 
-Aliases: `new`, `alias`
+Aliases: `ctempmute`
 
 Usage: `/tempmute <player> <duration> [reason]`
 
