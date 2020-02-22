@@ -150,16 +150,29 @@ Usage: `/<ServerName>`
 
 ***
 
-## Kick
+## SocialSpy
 
-Permission: `catalyst.command.kick`, `catalyst.command.kick.exempt`
+Permission: `catalyst.command.socialspy`, `catalyst.command.socialspy.onjoin`
+
+Usage: `/socialspy`
+
+***
+
+## Stafflist
+
+Permission: `catalyst.command.stafflist`
+
+* Owner: `catalyst.stafflist.owner`
+
+* Admin: `catalyst.stafflist.admin`
+
+* Staff: `catalyst.stafflist.staff`
 
 Aliases: `new`, `alias`
 
 Usage: `/kick <player> [reason]`
 
 ***
-
 ## TempMute
 
 Permission: `catalyst.command.mute`
