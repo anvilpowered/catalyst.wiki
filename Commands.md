@@ -81,3 +81,91 @@ Additional Usage:
 * Usage: `/exception list` 
 
 ***
+
+## List
+
+Permission: `catalyst.command.list`
+
+Aliases: `new`, `alias`
+
+Usage: `/list`
+
+***
+
+## Message
+
+Permission: `catalyst.command.kick`, `catalyst.command.kick.exempt`
+
+Aliases: `msg`, `pm`, `tell`, `whisper`
+
+Usage: `/msg <player> [message]`
+
+***
+
+## Mute
+
+Permission: `catalyst.command.mute`, `catalyst.command.mute.exempt`
+
+Aliases: `new`, `alias`
+
+Usage: `/mute <player> [reason]`
+
+***
+
+## Nickname
+
+Permission: `catalyst.command.nickname`, `catalyst.command.nickname.color`, `catalyst.command.nickname.other`
+
+Aliases: `new`, `alias`
+
+Usage: `/nick <nickname>` or `/nick <player> <nickname>`
+
+***
+
+## Reload
+
+Permission: `catalyst.command.reload`
+
+Aliases: `new`, `alias`
+
+Usage: `/catalyst reload`
+
+***
+
+## Send
+
+Permission: `catalyst.command.send`
+
+Aliases: `new`, `alias`
+
+Usage: `/send <player> <server>`
+
+***
+
+## Server
+
+Permission: `catalyst.command.server.<ServerName>`
+
+Usage: `/<ServerName>`
+
+***
+
+## Kick
+
+Permission: `catalyst.command.kick`, `catalyst.command.kick.exempt`
+
+Aliases: `new`, `alias`
+
+Usage: `/kick <player> [reason]`
+
+***
+
+## TempMute
+
+Permission: `catalyst.command.mute`
+
+Aliases: `new`, `alias`
+
+Usage: `/tempmute <player> <duration> [reason]`
+
+***
