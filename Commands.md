@@ -120,14 +120,6 @@ Usage: `/nick <nickname>` or `/nick <player> <nickname>`
 
 ***
 
-## Reload
-
-Permission: `catalyst.command.reload`
-
-Usage: `/catalyst reload`
-
-***
-
 ## Send
 
 Permission: `catalyst.command.send`
@@ -135,14 +127,6 @@ Permission: `catalyst.command.send`
 Aliases: `csend`
 
 Usage: `/send <player> <server>`
-
-***
-
-## Server
-
-Permission: `catalyst.command.server.<ServerName>`
-
-Usage: `/<ServerName>`
 
 ***
 
@@ -156,7 +140,7 @@ Usage: `/socialspy`
 
 ## Stafflist
 
-Permission: `catalyst.command.stafflist`
+Permission: `atalyst.stafflist.base`
 
 * Owner: `catalyst.stafflist.owner`
 
