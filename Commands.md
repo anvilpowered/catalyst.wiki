@@ -92,7 +92,7 @@ Usage: `/list`
 
 ## Message
 
-Permission: `catalyst.command.kick`, `catalyst.command.kick.exempt`
+Permission: `catalyst.command.message`
 
 Aliases: `msg`, `pm`, `tell`, `whisper`, `m`, `t`
 
